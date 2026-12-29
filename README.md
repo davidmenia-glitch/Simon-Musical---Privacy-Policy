@@ -61,7 +61,7 @@ If we change this policy, we will publish the new version on this page and updat
 
 ## 11. Contact
 
-David Fuentes, Spain. davidmenia@gmail.com
+David Fuentes, Spain. simonmusicalgame@gmail.com
 
 ---
 
@@ -126,4 +126,4 @@ Si cambiamos esta política, publicaremos la nueva versión en esta página y ac
 
 ## 11. Contacto
 
-David Fuentes, España. davidmenia@gmail.com
+David Fuentes, España. simonmusicalgame@gmail.com
