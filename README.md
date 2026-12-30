@@ -2,7 +2,7 @@
 
 # Simon Musical: Privacy Policy
 
-*Last updated: 29 December 2026*
+*Last updated: 30 December 2026*
 
 This Privacy Policy explains how Simon Musical ("the App"), a free musical memory game developed by David Fuentes ("we", "us"), handles information when you play.
 
@@ -37,7 +37,11 @@ The App asks whether you want to share usage statistics. They are off until some
 - device information, such as the model, system version and language
 - your approximate location, estimated from your IP address
 
-We use these statistics only to understand how the App is used and to improve it. We don't use them for ads or to find out who you are, and we don't send the advertising ID, your name or your email address to Analytics. If you turn them off, the App stops collecting them and deletes the Analytics data stored on your device. More information: https://firebase.google.com/support/privacy
+We use these statistics only to understand how the App is used and to improve it. We don't use them for ads or to find out who you are, and we don't send the advertising ID, your name or your email address to Analytics. If you turn them off, the App stops collecting them and deletes the Analytics data stored on your device.
+
+Older versions of the App don't show this question and collect these statistics by default. Update the App to be able to choose.
+
+More information: https://firebase.google.com/support/privacy
 
 ## 5. Google Play Games (optional)
 
@@ -79,7 +83,7 @@ David Fuentes, Spain. simonmusicalgame@gmail.com
 
 # Simon Musical: Política de privacidad
 
-*Última actualización: 29 de diciembre de 2026*
+*Última actualización: 30 de diciembre de 2026*
 
 Esta política explica cómo trata la información Simon Musical («la App»), un juego gratuito de memoria musical desarrollado por David Fuentes («nosotros»).
 
@@ -114,7 +118,11 @@ La App pregunta si quieres compartir estadísticas de uso. Están apagadas hasta
 - información del dispositivo, como el modelo, la versión del sistema y el idioma
 - tu ubicación aproximada, estimada a partir de la dirección IP
 
-Usamos estas estadísticas solo para entender cómo se usa la App y mejorarla. No las usamos para anuncios ni para averiguar quién eres, y no enviamos a Analytics el identificador de publicidad, tu nombre ni tu correo. Si las desactivas, la App deja de recogerlas y borra los datos de Analytics guardados en tu dispositivo. Más información: https://firebase.google.com/support/privacy
+Usamos estas estadísticas solo para entender cómo se usa la App y mejorarla. No las usamos para anuncios ni para averiguar quién eres, y no enviamos a Analytics el identificador de publicidad, tu nombre ni tu correo. Si las desactivas, la App deja de recogerlas y borra los datos de Analytics guardados en tu dispositivo.
+
+Las versiones anteriores de la App no muestran esta pregunta y recogen estas estadísticas por defecto. Actualiza la App para poder elegir.
+
+Más información: https://firebase.google.com/support/privacy
 
 ## 5. Google Play Games (opcional)
 
